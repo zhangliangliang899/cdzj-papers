@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>成都职教 · 论文检索</title>
+<meta name="description" content="成都职教论文检索平台，提供职业教育论文的题录、摘要与全文检索。" />
+<meta name="keywords" content="成都职教,职业教育,论文检索,职普融通,综合高中" />
+<link rel="canonical" href="index.html" />
+<style>
+    :root{--red:#C0141E;--blue:#1E5FA8;--blue-light:#E8F1FB;--gold:#C9A227;
+      --cream:#F7F6F2;--ink:#1A1A1A;--muted:#6B6B6B;--line:#DCE3EA;--card:#FFF}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.7}
+    .hero{background:linear-gradient(140deg,#8FC3E8 0%,#BFE0F5 55%,#EAF5FC 100%);border-bottom:5px solid var(--red)}
+    .header-inner{max-width:1080px;margin:0 auto;padding:26px 20px 18px;display:flex;align-items:center;gap:20px}
+    .logo{width:86px;height:86px;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+    .brand h1{font-family:"STKaiti","KaiTi","楷体",serif;font-size:52px;color:var(--red);margin:0;letter-spacing:4px;text-shadow:0 2px 0 #fff}
+    .brand .subtitle{color:var(--blue);font-size:15px;letter-spacing:2px}
+    .issue{margin-left:auto;text-align:right;color:var(--blue);font-size:13px}
+    .issue .big{font-size:24px;font-weight:700;color:var(--red)}
+    .topic-bar{background:var(--blue);color:#fff}
+    .topic-bar .inner{max-width:1080px;margin:0 auto;padding:9px 20px}
+    .topic-bar .kicker{font-size:13px;opacity:.85}
+    .topic-bar .headline{font-size:18px;font-weight:700}
+    main{max-width:1080px;margin:0 auto;padding:26px 20px}
+    .panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin-bottom:20px;box-shadow:0 2px 8px rgba(30,95,168,.05)}
+    h2{font-size:21px;margin:0 0 16px;color:var(--red);border-left:5px solid var(--red);padding-left:12px}
+    .search-bar{display:flex;gap:10px}
+    .search-bar input{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:4px;font-size:15px}
+    .search-bar button{padding:11px 22px;background:var(--red);color:#fff;border:0;border-radius:4px;cursor:pointer;font-size:15px}
+    .filters{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    .filters select{padding:6px 10px;border:1px solid var(--line);border-radius:4px}
+    .item{border-bottom:1px solid var(--line);padding:16px 0}
+    .item:last-child{border-bottom:0}
+    .item h3{margin:0 0 6px;font-size:18px}
+    .item h3 a{color:var(--blue);text-decoration:none}
+    .item h3 a:hover{text-decoration:underline;color:var(--red)}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:6px}
+    .tag{display:inline-block;background:var(--blue-light);color:var(--blue);font-size:12px;padding:2px 9px;border-radius:3px;margin-right:6px}
+    .abstract{font-size:14px;color:#333;margin-top:6px}
+    .doc h1{font-size:26px;color:var(--ink);line-height:1.4;margin:0 0 14px}
+    .doc .info{color:var(--muted);font-size:14px;margin-bottom:18px}
+    .doc .section-title{font-size:16px;color:var(--red);margin:20px 0 8px}
+    .doc .body{font-size:16px;line-height:1.9;white-space:pre-wrap}
+    .back{display:inline-block;margin-bottom:16px;color:var(--blue);text-decoration:none}
+    footer{text-align:center;color:#9aa3ad;font-size:12px;padding:24px 20px 40px}
+    @media(max-width:640px){.brand h1{font-size:38px}.logo{width:64px;height:64px}.issue{display:none}}
+    </style>
+</head>
+<body>
+<header class="hero">
+  <div class="header-inner">
+    <img class="logo" src="logo.png" alt="成都职教刊徽" />
+    <div class="brand"><h1>成都职教</h1><div class="subtitle">职业教育论文检索平台</div></div>
+    <div class="issue"><div class="top">2026年 · 论文检索</div><div class="big">公开版</div></div>
+  </div>
+  <div class="topic-bar"><div class="inner">
+    <div class="kicker">成都职教 · 论文检索平台</div>
+    <div class="headline">题名 · 作者 · 关键词 · 摘要　全文检索</div>
+  </div></div>
+</header>
+<main>
+  <section class="panel">
+    <h2>检索论文</h2>
+    <div class="search-bar">
+      <input type="text" id="q" placeholder="输入标题、作者、关键词或摘要中的词" />
+      <button type="button" id="btn">检索</button>
+    </div>
+    <div class="filters">
+      <span>年份：</span><select id="year"><option value="">全部</option><option value="2023">2023</option></select>
+      <span id="count" style="margin-left:auto">共 3 篇</span>
+    </div>
+  </section>
+  <section class="panel" id="list"><article class="item" data-text="闻香识茶艺 品汤展技能——简析“一次冲泡成型”练习法 张敏 茶叶冲泡技能、茶汤口感、“一次冲泡成型”练习法 茶，源于中国，是中国传统文化的标志性符号，但在生活中，人们对茶的保健功能认知不足，导致对茶的接受度不一，分析其原因，茶汤口感是其中比较重要的一项。香甜醇和的茶汤，能让人感受到茶的美好，以及茶文化中蕴含的人生哲理。如何冲泡香甜醇和的茶汤，其技能就显得尤为重要。本文通过介绍冲泡技能的训练，让学生能够熟练掌握冲泡技能、提高冲泡技巧，冲泡出醇香的茶汤。">
+  <h3><a href="papers/2023-01-tea-brewing.html">闻香识茶艺 品汤展技能——简析“一次冲泡成型”练习法</a></h3>
+  <div class="meta">作者：张敏　原载：《成都职教》2023年第一期</div>
+  <div><span class="tag">教学研究</span><span class="tag">2023</span><span class="tag">茶叶冲泡技能、茶汤口感、“一次冲泡成型”练习法</span></div>
+  <div class="abstract">茶，源于中国，是中国传统文化的标志性符号，但在生活中，人们对茶的保健功能认知不足，导致对茶的接受度不一，分析其原因，茶汤口感是其中比较重要的一项。香甜醇和的茶汤，能让人感受到茶的美好，以及茶文化中蕴含的人生哲理。如何冲泡香甜醇和的茶汤，其技能就显得尤为重要。本文通过介绍冲泡技能的训练，让学生能够熟练掌握冲泡技能、提高冲泡技巧，冲泡出醇香的茶汤。</div>
+</article>
+<article class="item" data-text="中职旅游专业学生情绪管理能力现状调查与分析 余成勤, 张敏 中职旅游专业学生、情绪管理能力 情绪管理能力作为人际关系管理的重要助推剂，在人的社会适应和心理健康中发挥着重要作用。为了更好了解中职旅游专业学生的情绪管理能力现状，为进一步培养他们的情绪管理能力提供有力的支持，本文结合工作实际，在对前人已有的相关情绪管理研究成果综合分析基础上，选取四川省大邑县职业高级中学在校旅游专业学生为对象，通过问卷调查分析，发现中职旅游专业学生情绪管理能力处于中等水平，其中情绪表达能力较好，情绪的控制能力最差，且在性别和年龄上不存在明显差异，在此基础上对进一步提高他们的情绪管理能力提出了建议。">
+  <h3><a href="papers/2023-04-emotion-survey.html">中职旅游专业学生情绪管理能力现状调查与分析</a></h3>
+  <div class="meta">作者：余成勤, 张敏　原载：《成都职教》2023年第四期</div>
+  <div><span class="tag">调查研究</span><span class="tag">2023</span><span class="tag">中职旅游专业学生、情绪管理能力</span></div>
+  <div class="abstract">情绪管理能力作为人际关系管理的重要助推剂，在人的社会适应和心理健康中发挥着重要作用。为了更好了解中职旅游专业学生的情绪管理能力现状，为进一步培养他们的情绪管理能力提供有力的支持，本文结合工作实际，在对前人已有的相关情绪管理研究成果综合分析基础上，选取四川省大邑县职业高级中学在校旅游专业学生为对象，通过问卷调查分析，发现中职旅游专业学生情绪管理能力处于中等水平，其中情绪表达能力较好，情绪的控制能力最差，且在性别和年龄上不存在明显差异，在此基础上对进一步提高他们的情绪管理能力提出了建议。</div>
+</article>
+<article class="item" data-text="扣心茶疗技术在中职心理健康教育中培养学生情绪管理能力的运用及对策分析 张敏 扣心茶疗技术、中职学生、心理健康教育、对策 如今随着我国经济的快速发展，人们的生活节奏明显加快，在社会竞争压力不断加剧的背景下，个体心理问题以及其引起的社会问题日益凸显，不仅是对于个体而言，尤其是在中小学领域，都提出了心理健康的重要性。在我国发布的《关于加强心理健康服务的指导意见》中，就提出了“中小学校要重视学生的心理健康教育，培养健康向上、积极乐观的心理品质，以此促进学生身体和心理的双重可持续发展”。本文以中职旅游专业学生为例，先对全校的旅游专业学生进行了心理健康调查，并分析了中职旅游专业学生情绪管理的现状以及特点，最后提出了在心理健康教育当中应用扣心茶疗技术，这样才能让茶艺课程更好地融入心理健康教育中，在专业知识和技能学习的同时，运用茶疗技术培养学生情绪管理能力和积极心理品质，不仅能提升学生情绪管理能力，增强专业核心能力，还能为学生就业打下基础。">
+  <h3><a href="papers/2023-05-tea-therapy.html">扣心茶疗技术在中职心理健康教育中培养学生情绪管理能力的运用及对策分析</a></h3>
+  <div class="meta">作者：张敏　原载：《成都职教》2023年第五期</div>
+  <div><span class="tag">教学研究</span><span class="tag">2023</span><span class="tag">扣心茶疗技术、中职学生、心理健康教育、对策</span></div>
+  <div class="abstract">如今随着我国经济的快速发展，人们的生活节奏明显加快，在社会竞争压力不断加剧的背景下，个体心理问题以及其引起的社会问题日益凸显，不仅是对于个体而言，尤其是在中小学领域，都提出了心理健康的重要性。在我国发布的《关于加强心理健康服务的指导意见》中，就提出了“中小学校要重视学生的心理健康教育，培养健康向上、积极乐观的心理品质，以此促进学生身体和心理的双重可持续发展”。本文以中职旅游专业学生为例，先对全校的旅游专业学生进行了心理健康调查，并分析了中职旅游专业学生情绪管理的现状以及特点，最后提出了在心理健康教育当中应用扣心茶疗技术，这样才能让茶艺课程更好地融入心理健康教育中，在专业知识和技能学习的同时，运用茶疗技术培养学生情绪管理能力和积极心理品质，不仅能提升学生情绪管理能力，增强专业核心能力，还能为学生就业打下基础。</div>
+</article></section>
+</main>
+<footer>成都职教 · 论文检索平台　|　内容依作者自存档公开</footer>
+<script>
+(function(){
+  var q=document.getElementById('q'),y=document.getElementById('year'),
+      btn=document.getElementById('btn'),cnt=document.getElementById('count'),
+      items=[].slice.call(document.querySelectorAll('.item'));
+  function run(){
+    var kw=(q.value||'').trim().toLowerCase(),yr=y.value,n=0;
+    items.forEach(function(el){
+      var ok=(!kw||(el.getAttribute('data-text')||'').indexOf(kw)>=0)&&(!yr||el.textContent.indexOf(yr)>=0);
+      el.style.display=ok?'':'none';if(ok)n++;
+    });
+    cnt.textContent='共 '+n+' 篇';
+  }
+  btn.addEventListener('click',run);q.addEventListener('input',run);y.addEventListener('change',run);
+})();
+</script>
+</body>
+</html>
